@@ -1,0 +1,19 @@
+# Ignore development dependencies and build artifacts
+**/node_modules
+**/dist
+__pycache__
+*.pyc
+*.log
+
+# Ignore version control and IDE files
+.git
+.gitignore
+.venv
+.idea/
+.vscode/
+
+# Ignore sensitive environment files
+.aws/
+
+# Re-include a specific file that was excluded by a wildcard rule above
+!README.md 
